@@ -1,2 +1,2 @@
-# mining-atlas-public
-Public, static deployment of the Persian mining innovation atlas.
+# Mining Innovation Atlas
+A separate deployment mirror containing only static website assets already public on Cloudflare Pages. The original development repository remains private. GitHub Pages publishes this verified snapshot on a push and refreshes it from the public production site every 30 minutes or manually. The source public-files.json contains the asset allowlist; no credentials or private repository access are required.

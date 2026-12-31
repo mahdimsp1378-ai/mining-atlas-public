@@ -1,0 +1,1 @@
+window.ADDRESS_REPORT={"total":125,"researched":125,"companies_address":76,"companies_exact":4,"companies_approx":113,"companies_unknown":8,"points_exact":7,"points_address_only":77,"companies_street_approx":11,"points_street_approx":11,"companies_new_address":25,"points_new_address":27};
